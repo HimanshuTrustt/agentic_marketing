@@ -1,0 +1,33 @@
+# Default provider — can be overridden per-run via CLI/UI/API
+provider: "anthropic"
+
+anthropic:
+  api_key: "${ANTHROPIC_API_KEY}"
+  model: "claude-sonnet-4-6"
+  max_tokens: 8192
+  research_max_tokens: 4096
+
+openai:
+  api_key: "${OPENAI_API_KEY}"
+  model: "gpt-4o"
+  max_tokens: 4096
+  research_max_tokens: 4096
+
+tavily:
+  api_key: "${TAVILY_API_KEY}"
+  max_results: 10
+
+paths:
+  marketingskills_dir: "/Users/himanshu/Documents/articles_generator/marketingskills/skills"
+  output_dir: "/Users/himanshu/Documents/articles_generator/trustt_content_engine/output"
+  company_context: "/Users/himanshu/Documents/articles_generator/trustt_content_engine/context/trustt_company_context.md"
+
+research:
+  max_searches: 12
+  news_days_back: 90
+
+content:
+  article_min_words: 1500
+  article_max_words: 2500
+  linkedin_min_words: 300
+  linkedin_max_words: 500
